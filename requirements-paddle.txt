@@ -1,0 +1,4 @@
+# Optional dependencies for PaddleOCR-based pipeline
+# Install a matching paddlepaddle or paddlepaddle-gpu wheel for your platform first.
+paddleocr>=3.2.0
+paddlex[ocr]>=3.2.0
