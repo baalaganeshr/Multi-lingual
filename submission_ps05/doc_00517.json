@@ -1,0 +1,295 @@
+{
+  "image": "doc_00517.png",
+  "detections": [
+    {
+      "bbox": [
+        0,
+        0,
+        792,
+        612
+      ],
+      "category_id": 4,
+      "confidence": 0.85
+    },
+    {
+      "bbox": [
+        206,
+        86,
+        6,
+        23
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        87,
+        86,
+        8,
+        27
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        163,
+        95,
+        6,
+        19
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        239,
+        86,
+        6,
+        24
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        211,
+        97,
+        6,
+        35
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        247,
+        95,
+        8,
+        26
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        333,
+        95,
+        6,
+        23
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        386,
+        86,
+        6,
+        32
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        415,
+        42,
+        7,
+        23
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        475,
+        86,
+        6,
+        21
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        341,
+        311,
+        4,
+        27
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        87,
+        309,
+        8,
+        19
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        183,
+        309,
+        6,
+        34
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        337,
+        582,
+        8,
+        19
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        515,
+        662,
+        8,
+        29
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        428,
+        309,
+        6,
+        18
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        106,
+        309,
+        6,
+        21
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        384,
+        95,
+        8,
+        23
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        361,
+        44,
+        5,
+        18
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        338,
+        42,
+        9,
+        15
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        274,
+        86,
+        6,
+        18
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        308,
+        645,
+        90,
+        251
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        50,
+        586,
+        90,
+        251
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        308,
+        528,
+        113,
+        251
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        51,
+        345,
+        140,
+        507
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        10,
+        36,
+        234,
+        592
+      ],
+      "category_id": 3,
+      "confidence": 0.7
+    },
+    {
+      "bbox": [
+        10,
+        304,
+        81,
+        592
+      ],
+      "category_id": 3,
+      "confidence": 0.7
+    },
+    {
+      "bbox": [
+        10,
+        526,
+        266,
+        592
+      ],
+      "category_id": 3,
+      "confidence": 0.7
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "image": "doc_03019.png",
+  "detections": [
+    {
+      "bbox": [
+        100,
+        123,
+        61,
+        11
+      ],
+      "category_id": 2,
+      "confidence": 0.85
+    },
+    {
+      "bbox": [
+        0,
+        0,
+        792,
+        612
+      ],
+      "category_id": 4,
+      "confidence": 0.85
+    },
+    {
+      "bbox": [
+        74,
+        639,
+        6,
+        17
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        114,
+        525,
+        5,
+        22
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        150,
+        224,
+        7,
+        39
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        198,
+        41,
+        6,
+        20
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        352,
+        567,
+        8,
+        20
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        350,
+        720,
+        6,
+        26
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        420,
+        683,
+        7,
+        16
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        521,
+        497,
+        6,
+        22
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        345,
+        225,
+        7,
+        33
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        510,
+        615,
+        5,
+        23
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        66,
+        517,
+        4,
+        29
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        81,
+        535,
+        7,
+        19
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        66,
+        553,
+        6,
+        24
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        470,
+        119,
+        7,
+        21
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        332,
+        157,
+        7,
+        29
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        400,
+        615,
+        7,
+        20
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        148,
+        697,
+        7,
+        21
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        164,
+        524,
+        6,
+        21
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        52,
+        632,
+        101,
+        249
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        51,
+        500,
+        73,
+        250
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        310,
+        490,
+        243,
+        250
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        70,
+        331,
+        146,
+        205
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        310,
+        279,
+        207,
+        250
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        74,
+        119,
+        159,
+        197
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        310,
+        79,
+        195,
+        250
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    }
+  ]
+}

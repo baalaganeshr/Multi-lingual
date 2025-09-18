@@ -1,0 +1,83 @@
+version: '3.8'
+
+# 🏆 PS-05 DOMINANT SYSTEM - Docker Compose 🏆
+# Complete ensemble system with GPU support for WINNING!
+
+services:
+  ps05-dominant:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    container_name: ps05-winning-system
+    restart: unless-stopped
+    
+    # GPU Support for RTX 3050
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    
+    # Environment variables for winning
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=compute,utility
+      - CUDA_DEVICE_ORDER=PCI_BUS_ID
+      - PYTORCH_CUDA_ALLOC_CONF=max_split_size_mb:2048
+      - OMP_NUM_THREADS=4
+      - MKL_NUM_THREADS=4
+      - ENGINE=ensemble
+      - MAX_BATCH_SIZE=2
+      - TARGET_MAP=85
+    
+    # Mount volumes for data persistence
+    volumes:
+      - ./data:/app/data:rw
+      - ./outputs:/app/outputs:rw
+      - ./models:/app/models:rw
+      - ./logs:/app/logs:rw
+      - ps05-models:/app/.cache
+    
+    # Port mappings for monitoring
+    ports:
+      - "11434:11434"  # Ollama server
+      - "8888:8888"    # Optional Jupyter
+      - "6006:6006"    # Optional TensorBoard
+    
+    # Health check
+    healthcheck:
+      test: ["CMD", "python", "/app/validate_system.py"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    
+    # Resource limits (optimize for RTX 3050)
+    mem_limit: 20g
+    memswap_limit: 24g
+    shm_size: 8g
+
+  # Optional: Monitoring service
+  ps05-monitor:
+    image: nvidia/cuda:11.8-base-ubuntu22.04
+    container_name: ps05-monitor
+    command: nvidia-smi -l 5
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    profiles:
+      - monitoring
+
+volumes:
+  ps05-models:
+    driver: local
+
+networks:
+  default:
+    driver: bridge

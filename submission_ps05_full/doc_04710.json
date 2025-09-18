@@ -1,0 +1,75 @@
+{
+  "image": "doc_04710.png",
+  "detections": [
+    {
+      "bbox": [
+        0,
+        0,
+        792,
+        601
+      ],
+      "category_id": 4,
+      "confidence": 0.85
+    },
+    {
+      "bbox": [
+        306,
+        671,
+        76,
+        249
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        47,
+        538,
+        210,
+        250
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        47,
+        309,
+        223,
+        250
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        72,
+        215,
+        64,
+        225
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        305,
+        68,
+        574,
+        250
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        47,
+        67,
+        125,
+        250
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    }
+  ]
+}

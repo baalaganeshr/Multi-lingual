@@ -1,0 +1,5197 @@
+{
+  "image_path": "data\\mock\\MOCK_DATA\\documents\\doc_00025.png",
+  "image_shape": [
+    792,
+    612,
+    3
+  ],
+  "detections": [
+    {
+      "category_id": 4,
+      "category": "Table",
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "confidence": 0.85,
+      "area": 483301
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        164,
+        719,
+        67,
+        10
+      ],
+      "confidence": 0.31382286921502606,
+      "area": 670
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        231,
+        449,
+        66,
+        10
+      ],
+      "confidence": 0.31361655773420477,
+      "area": 660
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        132,
+        507,
+        62,
+        10
+      ],
+      "confidence": 0.3127913118109196,
+      "area": 620
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        228,
+        684,
+        59,
+        10
+      ],
+      "confidence": 0.31217237736845577,
+      "area": 590
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        165,
+        696,
+        65,
+        9
+      ],
+      "confidence": 0.3120692216280451,
+      "area": 585
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        243,
+        672,
+        54,
+        10
+      ],
+      "confidence": 0.3111408199643494,
+      "area": 540
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        350,
+        648,
+        51,
+        10
+      ],
+      "confidence": 0.31052188552188553,
+      "area": 510
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        103,
+        578,
+        50,
+        10
+      ],
+      "confidence": 0.31031557404106425,
+      "area": 500
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        93,
+        410,
+        35,
+        14
+      ],
+      "confidence": 0.31010926256024296,
+      "area": 490
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        154,
+        201,
+        32,
+        15
+      ],
+      "confidence": 0.3099029510794217,
+      "area": 480
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        498,
+        566,
+        58,
+        8
+      ],
+      "confidence": 0.3095728527101076,
+      "area": 464
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        171,
+        684,
+        55,
+        8
+      ],
+      "confidence": 0.30907770515613653,
+      "area": 440
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        91,
+        519,
+        43,
+        10
+      ],
+      "confidence": 0.30887139367531524,
+      "area": 430
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        513,
+        519,
+        43,
+        10
+      ],
+      "confidence": 0.30887139367531524,
+      "area": 430
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        394,
+        554,
+        42,
+        10
+      ],
+      "confidence": 0.30866508219449396,
+      "area": 420
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        401,
+        660,
+        42,
+        10
+      ],
+      "confidence": 0.30866508219449396,
+      "area": 420
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        217,
+        519,
+        41,
+        10
+      ],
+      "confidence": 0.30845877071367267,
+      "area": 410
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        315,
+        660,
+        41,
+        10
+      ],
+      "confidence": 0.30845877071367267,
+      "area": 410
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        355,
+        601,
+        51,
+        8
+      ],
+      "confidence": 0.3084175084175084,
+      "area": 408
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        353,
+        519,
+        40,
+        10
+      ],
+      "confidence": 0.3082524592328514,
+      "area": 400
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        141,
+        472,
+        40,
+        10
+      ],
+      "confidence": 0.3082524592328514,
+      "area": 400
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        472,
+        519,
+        38,
+        10
+      ],
+      "confidence": 0.3078398362712088,
+      "area": 380
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        159,
+        707,
+        47,
+        8
+      ],
+      "confidence": 0.3077573116788803,
+      "area": 376
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        300,
+        121,
+        41,
+        9
+      ],
+      "confidence": 0.3076128936423054,
+      "area": 369
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        242,
+        498,
+        45,
+        8
+      ],
+      "confidence": 0.30742721330956624,
+      "area": 360
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        57,
+        472,
+        44,
+        8
+      ],
+      "confidence": 0.3072621641249092,
+      "area": 352
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        330,
+        484,
+        35,
+        10
+      ],
+      "confidence": 0.30722090182874495,
+      "area": 350
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        390,
+        531,
+        35,
+        10
+      ],
+      "confidence": 0.30722090182874495,
+      "area": 350
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        391,
+        566,
+        35,
+        10
+      ],
+      "confidence": 0.30722090182874495,
+      "area": 350
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        57,
+        660,
+        43,
+        8
+      ],
+      "confidence": 0.30709711494025216,
+      "area": 344
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        278,
+        416,
+        43,
+        8
+      ],
+      "confidence": 0.30709711494025216,
+      "area": 344
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        132,
+        590,
+        34,
+        10
+      ],
+      "confidence": 0.30701459034792367,
+      "area": 340
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        198,
+        121,
+        37,
+        9
+      ],
+      "confidence": 0.3068701723113488,
+      "area": 333
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        338,
+        554,
+        33,
+        10
+      ],
+      "confidence": 0.3068082788671024,
+      "area": 330
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        188,
+        592,
+        41,
+        8
+      ],
+      "confidence": 0.30676701657093813,
+      "area": 328
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        61,
+        169,
+        40,
+        8
+      ],
+      "confidence": 0.3066019673862811,
+      "area": 320
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        279,
+        201,
+        40,
+        8
+      ],
+      "confidence": 0.3066019673862811,
+      "area": 320
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        71,
+        384,
+        40,
+        8
+      ],
+      "confidence": 0.3066019673862811,
+      "area": 320
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        126,
+        449,
+        40,
+        8
+      ],
+      "confidence": 0.3066019673862811,
+      "area": 320
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        333,
+        543,
+        40,
+        8
+      ],
+      "confidence": 0.3066019673862811,
+      "area": 320
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        428,
+        531,
+        32,
+        10
+      ],
+      "confidence": 0.3066019673862811,
+      "area": 320
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        451,
+        660,
+        40,
+        8
+      ],
+      "confidence": 0.3066019673862811,
+      "area": 320
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        71,
+        322,
+        40,
+        8
+      ],
+      "confidence": 0.3066019673862811,
+      "area": 320
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        454,
+        612,
+        29,
+        11
+      ],
+      "confidence": 0.306581336238199,
+      "area": 319
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        121,
+        649,
+        35,
+        9
+      ],
+      "confidence": 0.30649881164587045,
+      "area": 315
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        61,
+        154,
+        39,
+        8
+      ],
+      "confidence": 0.30643691820162405,
+      "area": 312
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        57,
+        244,
+        39,
+        8
+      ],
+      "confidence": 0.30643691820162405,
+      "area": 312
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        71,
+        369,
+        39,
+        8
+      ],
+      "confidence": 0.30643691820162405,
+      "area": 312
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        437,
+        707,
+        39,
+        8
+      ],
+      "confidence": 0.30643691820162405,
+      "area": 312
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        104,
+        195,
+        24,
+        13
+      ],
+      "confidence": 0.30643691820162405,
+      "area": 312
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        57,
+        601,
+        38,
+        8
+      ],
+      "confidence": 0.30627186901696707,
+      "area": 304
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        445,
+        543,
+        38,
+        8
+      ],
+      "confidence": 0.30627186901696707,
+      "area": 304
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        181,
+        103,
+        38,
+        8
+      ],
+      "confidence": 0.30627186901696707,
+      "area": 304
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        406,
+        613,
+        30,
+        10
+      ],
+      "confidence": 0.3061893444246385,
+      "area": 300
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        411,
+        460,
+        37,
+        8
+      ],
+      "confidence": 0.30610681983231003,
+      "area": 296
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        414,
+        543,
+        29,
+        10
+      ],
+      "confidence": 0.30598303294381723,
+      "area": 290
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        359,
+        578,
+        29,
+        10
+      ],
+      "confidence": 0.30598303294381723,
+      "area": 290
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        367,
+        707,
+        29,
+        10
+      ],
+      "confidence": 0.30598303294381723,
+      "area": 290
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        397,
+        290,
+        36,
+        8
+      ],
+      "confidence": 0.305941770647653,
+      "area": 288
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        130,
+        416,
+        36,
+        8
+      ],
+      "confidence": 0.305941770647653,
+      "area": 288
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        75,
+        531,
+        36,
+        8
+      ],
+      "confidence": 0.305941770647653,
+      "area": 288
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        126,
+        614,
+        32,
+        9
+      ],
+      "confidence": 0.305941770647653,
+      "area": 288
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        249,
+        507,
+        36,
+        8
+      ],
+      "confidence": 0.305941770647653,
+      "area": 288
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        124,
+        684,
+        36,
+        8
+      ],
+      "confidence": 0.305941770647653,
+      "area": 288
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        372,
+        472,
+        36,
+        8
+      ],
+      "confidence": 0.305941770647653,
+      "area": 288
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        71,
+        307,
+        36,
+        8
+      ],
+      "confidence": 0.305941770647653,
+      "area": 288
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        315,
+        578,
+        36,
+        8
+      ],
+      "confidence": 0.305941770647653,
+      "area": 288
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        497,
+        709,
+        47,
+        6
+      ],
+      "confidence": 0.3058179837591602,
+      "area": 282
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        61,
+        138,
+        40,
+        7
+      ],
+      "confidence": 0.30577672146299595,
+      "area": 280
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        71,
+        353,
+        40,
+        7
+      ],
+      "confidence": 0.30577672146299595,
+      "area": 280
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        71,
+        291,
+        40,
+        7
+      ],
+      "confidence": 0.30577672146299595,
+      "area": 280
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        188,
+        543,
+        35,
+        8
+      ],
+      "confidence": 0.30577672146299595,
+      "area": 280
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        347,
+        531,
+        28,
+        10
+      ],
+      "confidence": 0.30577672146299595,
+      "area": 280
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        376,
+        543,
+        35,
+        8
+      ],
+      "confidence": 0.30577672146299595,
+      "area": 280
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        426,
+        472,
+        35,
+        8
+      ],
+      "confidence": 0.30577672146299595,
+      "area": 280
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        431,
+        484,
+        35,
+        8
+      ],
+      "confidence": 0.30577672146299595,
+      "area": 280
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        235,
+        720,
+        40,
+        7
+      ],
+      "confidence": 0.30577672146299595,
+      "area": 280
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        315,
+        720,
+        40,
+        7
+      ],
+      "confidence": 0.30577672146299595,
+      "area": 280
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        57,
+        673,
+        31,
+        9
+      ],
+      "confidence": 0.30575609031491385,
+      "area": 279
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        499,
+        137,
+        34,
+        8
+      ],
+      "confidence": 0.3056116722783389,
+      "area": 272
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        187,
+        451,
+        34,
+        8
+      ],
+      "confidence": 0.3056116722783389,
+      "area": 272
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        507,
+        578,
+        34,
+        8
+      ],
+      "confidence": 0.3056116722783389,
+      "area": 272
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        194,
+        603,
+        45,
+        6
+      ],
+      "confidence": 0.30557040998217466,
+      "area": 270
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        233,
+        591,
+        30,
+        9
+      ],
+      "confidence": 0.30557040998217466,
+      "area": 270
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        245,
+        707,
+        27,
+        10
+      ],
+      "confidence": 0.30557040998217466,
+      "area": 270
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        417,
+        625,
+        30,
+        9
+      ],
+      "confidence": 0.30557040998217466,
+      "area": 270
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        72,
+        185,
+        38,
+        7
+      ],
+      "confidence": 0.30548788538984617,
+      "area": 266
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        72,
+        400,
+        38,
+        7
+      ],
+      "confidence": 0.30548788538984617,
+      "area": 266
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        164,
+        185,
+        33,
+        8
+      ],
+      "confidence": 0.3054466230936819,
+      "area": 264
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        517,
+        637,
+        33,
+        8
+      ],
+      "confidence": 0.3054466230936819,
+      "area": 264
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        164,
+        400,
+        33,
+        8
+      ],
+      "confidence": 0.3054466230936819,
+      "area": 264
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        478,
+        461,
+        29,
+        9
+      ],
+      "confidence": 0.3053847296494355,
+      "area": 261
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        258,
+        202,
+        20,
+        13
+      ],
+      "confidence": 0.3053640985013534,
+      "area": 260
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        61,
+        193,
+        32,
+        8
+      ],
+      "confidence": 0.3052815739090249,
+      "area": 256
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        61,
+        408,
+        32,
+        8
+      ],
+      "confidence": 0.3052815739090249,
+      "area": 256
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        331,
+        568,
+        32,
+        8
+      ],
+      "confidence": 0.3052815739090249,
+      "area": 256
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        481,
+        637,
+        32,
+        8
+      ],
+      "confidence": 0.3052815739090249,
+      "area": 256
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        98,
+        424,
+        36,
+        7
+      ],
+      "confidence": 0.3051990493166964,
+      "area": 252
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        508,
+        450,
+        36,
+        7
+      ],
+      "confidence": 0.3051990493166964,
+      "area": 252
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        315,
+        684,
+        25,
+        10
+      ],
+      "confidence": 0.3051577870205321,
+      "area": 250
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        167,
+        566,
+        31,
+        8
+      ],
+      "confidence": 0.30511652472436784,
+      "area": 248
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        358,
+        449,
+        31,
+        8
+      ],
+      "confidence": 0.30511652472436784,
+      "area": 248
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        218,
+        203,
+        41,
+        6
+      ],
+      "confidence": 0.3050752624282036,
+      "area": 246
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        220,
+        418,
+        41,
+        6
+      ],
+      "confidence": 0.3050752624282036,
+      "area": 246
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        157,
+        555,
+        27,
+        9
+      ],
+      "confidence": 0.3050133689839572,
+      "area": 243
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        61,
+        201,
+        30,
+        8
+      ],
+      "confidence": 0.3049514755397108,
+      "area": 240
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        273,
+        613,
+        24,
+        10
+      ],
+      "confidence": 0.3049514755397108,
+      "area": 240
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        61,
+        416,
+        30,
+        8
+      ],
+      "confidence": 0.3049514755397108,
+      "area": 240
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        130,
+        531,
+        24,
+        10
+      ],
+      "confidence": 0.3049514755397108,
+      "area": 240
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        241,
+        601,
+        30,
+        8
+      ],
+      "confidence": 0.3049514755397108,
+      "area": 240
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        341,
+        672,
+        30,
+        8
+      ],
+      "confidence": 0.3049514755397108,
+      "area": 240
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        405,
+        650,
+        30,
+        8
+      ],
+      "confidence": 0.3049514755397108,
+      "area": 240
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        492,
+        672,
+        30,
+        8
+      ],
+      "confidence": 0.3049514755397108,
+      "area": 240
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        186,
+        462,
+        30,
+        8
+      ],
+      "confidence": 0.3049514755397108,
+      "area": 240
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        111,
+        41,
+        34,
+        7
+      ],
+      "confidence": 0.30491021324354656,
+      "area": 238
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        252,
+        578,
+        34,
+        7
+      ],
+      "confidence": 0.30491021324354656,
+      "area": 238
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        257,
+        626,
+        26,
+        9
+      ],
+      "confidence": 0.30482768865121807,
+      "area": 234
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        74,
+        579,
+        26,
+        9
+      ],
+      "confidence": 0.30482768865121807,
+      "area": 234
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        196,
+        672,
+        29,
+        8
+      ],
+      "confidence": 0.3047864263550538,
+      "area": 232
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        527,
+        719,
+        29,
+        8
+      ],
+      "confidence": 0.3047864263550538,
+      "area": 232
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        353,
+        408,
+        29,
+        8
+      ],
+      "confidence": 0.3047864263550538,
+      "area": 232
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        184,
+        496,
+        29,
+        8
+      ],
+      "confidence": 0.3047864263550538,
+      "area": 232
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        353,
+        193,
+        29,
+        8
+      ],
+      "confidence": 0.3047864263550538,
+      "area": 232
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        274,
+        648,
+        23,
+        10
+      ],
+      "confidence": 0.3047451640588895,
+      "area": 230
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        103,
+        590,
+        23,
+        10
+      ],
+      "confidence": 0.3047451640588895,
+      "area": 230
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        121,
+        194,
+        32,
+        7
+      ],
+      "confidence": 0.3046213771703968,
+      "area": 224
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        121,
+        409,
+        32,
+        7
+      ],
+      "confidence": 0.3046213771703968,
+      "area": 224
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        414,
+        519,
+        28,
+        8
+      ],
+      "confidence": 0.3046213771703968,
+      "area": 224
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        315,
+        639,
+        28,
+        8
+      ],
+      "confidence": 0.3046213771703968,
+      "area": 224
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        315,
+        707,
+        28,
+        8
+      ],
+      "confidence": 0.3046213771703968,
+      "area": 224
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        409,
+        721,
+        28,
+        8
+      ],
+      "confidence": 0.3046213771703968,
+      "area": 224
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        456,
+        649,
+        32,
+        7
+      ],
+      "confidence": 0.3046213771703968,
+      "area": 224
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        57,
+        103,
+        31,
+        7
+      ],
+      "confidence": 0.3044769591338219,
+      "area": 217
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        127,
+        719,
+        27,
+        8
+      ],
+      "confidence": 0.30445632798573974,
+      "area": 216
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        57,
+        637,
+        27,
+        8
+      ],
+      "confidence": 0.30445632798573974,
+      "area": 216
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        132,
+        601,
+        27,
+        8
+      ],
+      "confidence": 0.30445632798573974,
+      "area": 216
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        264,
+        695,
+        27,
+        8
+      ],
+      "confidence": 0.30445632798573974,
+      "area": 216
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        372,
+        719,
+        27,
+        8
+      ],
+      "confidence": 0.30445632798573974,
+      "area": 216
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        433,
+        672,
+        27,
+        8
+      ],
+      "confidence": 0.30445632798573974,
+      "area": 216
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        520,
+        486,
+        36,
+        6
+      ],
+      "confidence": 0.30445632798573974,
+      "area": 216
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        93,
+        637,
+        27,
+        8
+      ],
+      "confidence": 0.30445632798573974,
+      "area": 216
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        321,
+        201,
+        30,
+        7
+      ],
+      "confidence": 0.30433254109724694,
+      "area": 210
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        323,
+        416,
+        30,
+        7
+      ],
+      "confidence": 0.30433254109724694,
+      "area": 210
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        535,
+        472,
+        21,
+        10
+      ],
+      "confidence": 0.30433254109724694,
+      "area": 210
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        67,
+        122,
+        26,
+        8
+      ],
+      "confidence": 0.3042912788010827,
+      "area": 208
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        293,
+        321,
+        26,
+        8
+      ],
+      "confidence": 0.3042912788010827,
+      "area": 208
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        88,
+        496,
+        26,
+        8
+      ],
+      "confidence": 0.3042912788010827,
+      "area": 208
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        251,
+        639,
+        26,
+        8
+      ],
+      "confidence": 0.3042912788010827,
+      "area": 208
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        57,
+        449,
+        26,
+        8
+      ],
+      "confidence": 0.3042912788010827,
+      "area": 208
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        513,
+        648,
+        26,
+        8
+      ],
+      "confidence": 0.3042912788010827,
+      "area": 208
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        238,
+        244,
+        26,
+        8
+      ],
+      "confidence": 0.3042912788010827,
+      "area": 208
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        88,
+        460,
+        26,
+        8
+      ],
+      "confidence": 0.3042912788010827,
+      "area": 208
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        300,
+        262,
+        23,
+        9
+      ],
+      "confidence": 0.3042706476530006,
+      "area": 207
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        333,
+        497,
+        23,
+        9
+      ],
+      "confidence": 0.3042706476530006,
+      "area": 207
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        269,
+        193,
+        29,
+        7
+      ],
+      "confidence": 0.30418812306067206,
+      "area": 203
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        269,
+        408,
+        29,
+        7
+      ],
+      "confidence": 0.30418812306067206,
+      "area": 203
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        212,
+        263,
+        25,
+        8
+      ],
+      "confidence": 0.30412622961642566,
+      "area": 200
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        86,
+        707,
+        25,
+        8
+      ],
+      "confidence": 0.30412622961642566,
+      "area": 200
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        121,
+        674,
+        25,
+        8
+      ],
+      "confidence": 0.30412622961642566,
+      "area": 200
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        315,
+        674,
+        25,
+        8
+      ],
+      "confidence": 0.30412622961642566,
+      "area": 200
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        354,
+        639,
+        25,
+        8
+      ],
+      "confidence": 0.30412622961642566,
+      "area": 200
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        486,
+        603,
+        25,
+        8
+      ],
+      "confidence": 0.30412622961642566,
+      "area": 200
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        460,
+        591,
+        22,
+        9
+      ],
+      "confidence": 0.3040849673202614,
+      "area": 198
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        512,
+        601,
+        22,
+        9
+      ],
+      "confidence": 0.3040849673202614,
+      "area": 198
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        61,
+        424,
+        28,
+        7
+      ],
+      "confidence": 0.30404370502409717,
+      "area": 196
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        278,
+        103,
+        28,
+        7
+      ],
+      "confidence": 0.30404370502409717,
+      "area": 196
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        178,
+        203,
+        16,
+        12
+      ],
+      "confidence": 0.3039611804317687,
+      "area": 192
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        474,
+        531,
+        24,
+        8
+      ],
+      "confidence": 0.3039611804317687,
+      "area": 192
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        315,
+        613,
+        24,
+        8
+      ],
+      "confidence": 0.3039611804317687,
+      "area": 192
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        537,
+        672,
+        19,
+        10
+      ],
+      "confidence": 0.30391991813560437,
+      "area": 190
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        56,
+        462,
+        31,
+        6
+      ],
+      "confidence": 0.3038373935432759,
+      "area": 186
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        248,
+        613,
+        23,
+        8
+      ],
+      "confidence": 0.30379613124711163,
+      "area": 184
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        117,
+        496,
+        23,
+        8
+      ],
+      "confidence": 0.30379613124711163,
+      "area": 184
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        81,
+        567,
+        23,
+        8
+      ],
+      "confidence": 0.30379613124711163,
+      "area": 184
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        179,
+        533,
+        23,
+        8
+      ],
+      "confidence": 0.30379613124711163,
+      "area": 184
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        142,
+        637,
+        23,
+        8
+      ],
+      "confidence": 0.30379613124711163,
+      "area": 184
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        161,
+        627,
+        23,
+        8
+      ],
+      "confidence": 0.30379613124711163,
+      "area": 184
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        333,
+        625,
+        23,
+        8
+      ],
+      "confidence": 0.30379613124711163,
+      "area": 184
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        466,
+        416,
+        23,
+        8
+      ],
+      "confidence": 0.30379613124711163,
+      "area": 184
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        499,
+        416,
+        23,
+        8
+      ],
+      "confidence": 0.30379613124711163,
+      "area": 184
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        511,
+        472,
+        23,
+        8
+      ],
+      "confidence": 0.30379613124711163,
+      "area": 184
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        464,
+        578,
+        23,
+        8
+      ],
+      "confidence": 0.30379613124711163,
+      "area": 184
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        496,
+        554,
+        23,
+        8
+      ],
+      "confidence": 0.30379613124711163,
+      "area": 184
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        315,
+        601,
+        23,
+        8
+      ],
+      "confidence": 0.30379613124711163,
+      "area": 184
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        494,
+        321,
+        23,
+        8
+      ],
+      "confidence": 0.30379613124711163,
+      "area": 184
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        494,
+        153,
+        23,
+        8
+      ],
+      "confidence": 0.30379613124711163,
+      "area": 184
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        83,
+        41,
+        26,
+        7
+      ],
+      "confidence": 0.3037548689509474,
+      "area": 182
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        261,
+        519,
+        20,
+        9
+      ],
+      "confidence": 0.30371360665478314,
+      "area": 180
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        469,
+        201,
+        22,
+        8
+      ],
+      "confidence": 0.3036310820624546,
+      "area": 176
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        139,
+        695,
+        22,
+        8
+      ],
+      "confidence": 0.3036310820624546,
+      "area": 176
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        330,
+        460,
+        22,
+        8
+      ],
+      "confidence": 0.3036310820624546,
+      "area": 176
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        419,
+        578,
+        22,
+        8
+      ],
+      "confidence": 0.3036310820624546,
+      "area": 176
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        393,
+        637,
+        22,
+        8
+      ],
+      "confidence": 0.3036310820624546,
+      "area": 176
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        412,
+        244,
+        22,
+        8
+      ],
+      "confidence": 0.3036310820624546,
+      "area": 176
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        454,
+        449,
+        22,
+        8
+      ],
+      "confidence": 0.3036310820624546,
+      "area": 176
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        76,
+        209,
+        22,
+        8
+      ],
+      "confidence": 0.3036310820624546,
+      "area": 176
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        276,
+        244,
+        25,
+        7
+      ],
+      "confidence": 0.3036104509143725,
+      "area": 175
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        384,
+        244,
+        25,
+        7
+      ],
+      "confidence": 0.3036104509143725,
+      "area": 175
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        116,
+        103,
+        25,
+        7
+      ],
+      "confidence": 0.3036104509143725,
+      "area": 175
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        308,
+        103,
+        25,
+        7
+      ],
+      "confidence": 0.3036104509143725,
+      "area": 175
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        90,
+        451,
+        29,
+        6
+      ],
+      "confidence": 0.30358981976629035,
+      "area": 174
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        57,
+        566,
+        17,
+        10
+      ],
+      "confidence": 0.30350729517396186,
+      "area": 170
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        139,
+        625,
+        17,
+        10
+      ],
+      "confidence": 0.30350729517396186,
+      "area": 170
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        315,
+        496,
+        17,
+        10
+      ],
+      "confidence": 0.30350729517396186,
+      "area": 170
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        539,
+        601,
+        17,
+        10
+      ],
+      "confidence": 0.30350729517396186,
+      "area": 170
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        57,
+        41,
+        24,
+        7
+      ],
+      "confidence": 0.30346603287779755,
+      "area": 168
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        112,
+        185,
+        24,
+        7
+      ],
+      "confidence": 0.30346603287779755,
+      "area": 168
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        61,
+        263,
+        21,
+        8
+      ],
+      "confidence": 0.30346603287779755,
+      "area": 168
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        112,
+        400,
+        24,
+        7
+      ],
+      "confidence": 0.30346603287779755,
+      "area": 168
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        251,
+        648,
+        21,
+        8
+      ],
+      "confidence": 0.30346603287779755,
+      "area": 168
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        211,
+        660,
+        21,
+        8
+      ],
+      "confidence": 0.30346603287779755,
+      "area": 168
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        165,
+        521,
+        21,
+        8
+      ],
+      "confidence": 0.30346603287779755,
+      "area": 168
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        460,
+        719,
+        21,
+        8
+      ],
+      "confidence": 0.30346603287779755,
+      "area": 168
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        366,
+        462,
+        21,
+        8
+      ],
+      "confidence": 0.30346603287779755,
+      "area": 168
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        148,
+        244,
+        24,
+        7
+      ],
+      "confidence": 0.30346603287779755,
+      "area": 168
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        228,
+        103,
+        24,
+        7
+      ],
+      "confidence": 0.30346603287779755,
+      "area": 168
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        203,
+        556,
+        27,
+        6
+      ],
+      "confidence": 0.3033422459893048,
+      "area": 162
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        484,
+        485,
+        18,
+        9
+      ],
+      "confidence": 0.3033422459893048,
+      "area": 162
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        272,
+        122,
+        23,
+        7
+      ],
+      "confidence": 0.30332161484122266,
+      "area": 161
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        130,
+        201,
+        23,
+        7
+      ],
+      "confidence": 0.30332161484122266,
+      "area": 161
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        272,
+        263,
+        23,
+        7
+      ],
+      "confidence": 0.30332161484122266,
+      "area": 161
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        494,
+        307,
+        23,
+        7
+      ],
+      "confidence": 0.30332161484122266,
+      "area": 161
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        141,
+        185,
+        20,
+        8
+      ],
+      "confidence": 0.30330098369314057,
+      "area": 160
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        331,
+        193,
+        20,
+        8
+      ],
+      "confidence": 0.30330098369314057,
+      "area": 160
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        141,
+        400,
+        20,
+        8
+      ],
+      "confidence": 0.30330098369314057,
+      "area": 160
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        73,
+        590,
+        20,
+        8
+      ],
+      "confidence": 0.30330098369314057,
+      "area": 160
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        108,
+        568,
+        20,
+        8
+      ],
+      "confidence": 0.30330098369314057,
+      "area": 160
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        133,
+        507,
+        16,
+        10
+      ],
+      "confidence": 0.30330098369314057,
+      "area": 160
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        217,
+        507,
+        20,
+        8
+      ],
+      "confidence": 0.30330098369314057,
+      "area": 160
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        157,
+        578,
+        20,
+        8
+      ],
+      "confidence": 0.30330098369314057,
+      "area": 160
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        277,
+        531,
+        20,
+        8
+      ],
+      "confidence": 0.30330098369314057,
+      "area": 160
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        331,
+        408,
+        20,
+        8
+      ],
+      "confidence": 0.30330098369314057,
+      "area": 160
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        361,
+        613,
+        20,
+        8
+      ],
+      "confidence": 0.30330098369314057,
+      "area": 160
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        451,
+        625,
+        20,
+        8
+      ],
+      "confidence": 0.30330098369314057,
+      "area": 160
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        469,
+        674,
+        20,
+        8
+      ],
+      "confidence": 0.30330098369314057,
+      "area": 160
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        476,
+        627,
+        20,
+        8
+      ],
+      "confidence": 0.30330098369314057,
+      "area": 160
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        533,
+        613,
+        20,
+        8
+      ],
+      "confidence": 0.30330098369314057,
+      "area": 160
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        449,
+        554,
+        20,
+        8
+      ],
+      "confidence": 0.30330098369314057,
+      "area": 160
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        461,
+        601,
+        20,
+        8
+      ],
+      "confidence": 0.30330098369314057,
+      "area": 160
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        57,
+        709,
+        20,
+        8
+      ],
+      "confidence": 0.30330098369314057,
+      "area": 160
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        429,
+        416,
+        20,
+        8
+      ],
+      "confidence": 0.30330098369314057,
+      "area": 160
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        57,
+        625,
+        20,
+        8
+      ],
+      "confidence": 0.30330098369314057,
+      "area": 160
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        174,
+        245,
+        26,
+        6
+      ],
+      "confidence": 0.303218459100812,
+      "area": 156
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        56,
+        84,
+        22,
+        7
+      ],
+      "confidence": 0.3031771968046478,
+      "area": 154
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        56,
+        225,
+        22,
+        7
+      ],
+      "confidence": 0.3031771968046478,
+      "area": 154
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        134,
+        209,
+        22,
+        7
+      ],
+      "confidence": 0.3031771968046478,
+      "area": 154
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        154,
+        460,
+        17,
+        9
+      ],
+      "confidence": 0.3031565656565656,
+      "area": 153
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        425,
+        201,
+        19,
+        8
+      ],
+      "confidence": 0.30313593450848353,
+      "area": 152
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        109,
+        507,
+        19,
+        8
+      ],
+      "confidence": 0.30313593450848353,
+      "area": 152
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        57,
+        648,
+        19,
+        8
+      ],
+      "confidence": 0.30313593450848353,
+      "area": 152
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        500,
+        660,
+        19,
+        8
+      ],
+      "confidence": 0.30313593450848353,
+      "area": 152
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        490,
+        474,
+        19,
+        8
+      ],
+      "confidence": 0.30313593450848353,
+      "area": 152
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        537,
+        531,
+        19,
+        8
+      ],
+      "confidence": 0.30313593450848353,
+      "area": 152
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        368,
+        566,
+        19,
+        8
+      ],
+      "confidence": 0.30313593450848353,
+      "area": 152
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        114,
+        531,
+        15,
+        10
+      ],
+      "confidence": 0.3030946722123193,
+      "area": 150
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        331,
+        592,
+        25,
+        6
+      ],
+      "confidence": 0.3030946722123193,
+      "area": 150
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        303,
+        245,
+        25,
+        6
+      ],
+      "confidence": 0.3030946722123193,
+      "area": 150
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        504,
+        384,
+        25,
+        6
+      ],
+      "confidence": 0.3030946722123193,
+      "area": 150
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        502,
+        201,
+        21,
+        7
+      ],
+      "confidence": 0.3030327787680729,
+      "area": 147
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        165,
+        544,
+        21,
+        7
+      ],
+      "confidence": 0.3030327787680729,
+      "area": 147
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        525,
+        416,
+        21,
+        7
+      ],
+      "confidence": 0.3030327787680729,
+      "area": 147
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        398,
+        121,
+        18,
+        8
+      ],
+      "confidence": 0.3029708853238265,
+      "area": 144
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        499,
+        121,
+        18,
+        8
+      ],
+      "confidence": 0.3029708853238265,
+      "area": 144
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        89,
+        263,
+        18,
+        8
+      ],
+      "confidence": 0.3029708853238265,
+      "area": 144
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        398,
+        262,
+        18,
+        8
+      ],
+      "confidence": 0.3029708853238265,
+      "area": 144
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        499,
+        262,
+        18,
+        8
+      ],
+      "confidence": 0.3029708853238265,
+      "area": 144
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        517,
+        352,
+        18,
+        8
+      ],
+      "confidence": 0.3029708853238265,
+      "area": 144
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        57,
+        721,
+        18,
+        8
+      ],
+      "confidence": 0.3029708853238265,
+      "area": 144
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        258,
+        660,
+        18,
+        8
+      ],
+      "confidence": 0.3029708853238265,
+      "area": 144
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        109,
+        543,
+        18,
+        8
+      ],
+      "confidence": 0.3029708853238265,
+      "area": 144
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        130,
+        660,
+        18,
+        8
+      ],
+      "confidence": 0.3029708853238265,
+      "area": 144
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        226,
+        545,
+        24,
+        6
+      ],
+      "confidence": 0.3029708853238265,
+      "area": 144
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        233,
+        554,
+        18,
+        8
+      ],
+      "confidence": 0.3029708853238265,
+      "area": 144
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        486,
+        721,
+        24,
+        6
+      ],
+      "confidence": 0.3029708853238265,
+      "area": 144
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        517,
+        168,
+        18,
+        8
+      ],
+      "confidence": 0.3029708853238265,
+      "area": 144
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        168,
+        193,
+        20,
+        7
+      ],
+      "confidence": 0.302888360731498,
+      "area": 140
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        168,
+        408,
+        20,
+        7
+      ],
+      "confidence": 0.302888360731498,
+      "area": 140
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        118,
+        708,
+        20,
+        7
+      ],
+      "confidence": 0.302888360731498,
+      "area": 140
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        120,
+        578,
+        20,
+        7
+      ],
+      "confidence": 0.302888360731498,
+      "area": 140
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        169,
+        638,
+        20,
+        7
+      ],
+      "confidence": 0.302888360731498,
+      "area": 140
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        243,
+        672,
+        14,
+        10
+      ],
+      "confidence": 0.302888360731498,
+      "area": 140
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        360,
+        650,
+        20,
+        7
+      ],
+      "confidence": 0.302888360731498,
+      "area": 140
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        180,
+        648,
+        14,
+        10
+      ],
+      "confidence": 0.302888360731498,
+      "area": 140
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        406,
+        384,
+        23,
+        6
+      ],
+      "confidence": 0.3028470984353337,
+      "area": 138
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        104,
+        472,
+        17,
+        8
+      ],
+      "confidence": 0.30280583613916945,
+      "area": 136
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        280,
+        637,
+        17,
+        8
+      ],
+      "confidence": 0.30280583613916945,
+      "area": 136
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        109,
+        625,
+        17,
+        8
+      ],
+      "confidence": 0.30280583613916945,
+      "area": 136
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        281,
+        554,
+        17,
+        8
+      ],
+      "confidence": 0.30280583613916945,
+      "area": 136
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        315,
+        625,
+        17,
+        8
+      ],
+      "confidence": 0.30280583613916945,
+      "area": 136
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        410,
+        416,
+        17,
+        8
+      ],
+      "confidence": 0.30280583613916945,
+      "area": 136
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        158,
+        648,
+        17,
+        8
+      ],
+      "confidence": 0.30280583613916945,
+      "area": 136
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        196,
+        262,
+        15,
+        9
+      ],
+      "confidence": 0.30278520499108735,
+      "area": 135
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        204,
+        532,
+        15,
+        9
+      ],
+      "confidence": 0.30278520499108735,
+      "area": 135
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        61,
+        338,
+        19,
+        7
+      ],
+      "confidence": 0.30274394269492305,
+      "area": 133
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        499,
+        291,
+        19,
+        7
+      ],
+      "confidence": 0.30274394269492305,
+      "area": 133
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        257,
+        684,
+        19,
+        7
+      ],
+      "confidence": 0.30274394269492305,
+      "area": 133
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        381,
+        648,
+        19,
+        7
+      ],
+      "confidence": 0.30274394269492305,
+      "area": 133
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        230,
+        627,
+        22,
+        6
+      ],
+      "confidence": 0.30272331154684096,
+      "area": 132
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        403,
+        451,
+        22,
+        6
+      ],
+      "confidence": 0.30272331154684096,
+      "area": 132
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        208,
+        648,
+        16,
+        8
+      ],
+      "confidence": 0.3026407869545124,
+      "area": 128
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        123,
+        637,
+        16,
+        8
+      ],
+      "confidence": 0.3026407869545124,
+      "area": 128
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        161,
+        601,
+        16,
+        8
+      ],
+      "confidence": 0.3026407869545124,
+      "area": 128
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        281,
+        566,
+        16,
+        8
+      ],
+      "confidence": 0.3026407869545124,
+      "area": 128
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        315,
+        531,
+        16,
+        8
+      ],
+      "confidence": 0.3026407869545124,
+      "area": 128
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        347,
+        707,
+        16,
+        8
+      ],
+      "confidence": 0.3026407869545124,
+      "area": 128
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        485,
+        590,
+        16,
+        8
+      ],
+      "confidence": 0.3026407869545124,
+      "area": 128
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        204,
+        321,
+        16,
+        8
+      ],
+      "confidence": 0.3026407869545124,
+      "area": 128
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        177,
+        122,
+        18,
+        7
+      ],
+      "confidence": 0.30259952465834816,
+      "area": 126
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        195,
+        209,
+        18,
+        7
+      ],
+      "confidence": 0.30259952465834816,
+      "area": 126
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        61,
+        276,
+        18,
+        7
+      ],
+      "confidence": 0.30259952465834816,
+      "area": 126
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        176,
+        263,
+        18,
+        7
+      ],
+      "confidence": 0.30259952465834816,
+      "area": 126
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        105,
+        662,
+        21,
+        6
+      ],
+      "confidence": 0.30259952465834816,
+      "area": 126
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        161,
+        660,
+        18,
+        7
+      ],
+      "confidence": 0.30259952465834816,
+      "area": 126
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        397,
+        591,
+        18,
+        7
+      ],
+      "confidence": 0.30259952465834816,
+      "area": 126
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        520,
+        461,
+        18,
+        7
+      ],
+      "confidence": 0.30259952465834816,
+      "area": 126
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        236,
+        660,
+        18,
+        7
+      ],
+      "confidence": 0.30259952465834816,
+      "area": 126
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        57,
+        697,
+        25,
+        5
+      ],
+      "confidence": 0.30257889351026607,
+      "area": 125
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        74,
+        684,
+        15,
+        8
+      ],
+      "confidence": 0.3024757377698554,
+      "area": 120
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        102,
+        672,
+        15,
+        8
+      ],
+      "confidence": 0.3024757377698554,
+      "area": 120
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        233,
+        637,
+        15,
+        8
+      ],
+      "confidence": 0.3024757377698554,
+      "area": 120
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        123,
+        472,
+        15,
+        8
+      ],
+      "confidence": 0.3024757377698554,
+      "area": 120
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        73,
+        519,
+        15,
+        8
+      ],
+      "confidence": 0.3024757377698554,
+      "area": 120
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        57,
+        545,
+        15,
+        8
+      ],
+      "confidence": 0.3024757377698554,
+      "area": 120
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        233,
+        460,
+        15,
+        8
+      ],
+      "confidence": 0.3024757377698554,
+      "area": 120
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        187,
+        556,
+        15,
+        8
+      ],
+      "confidence": 0.3024757377698554,
+      "area": 120
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        266,
+        543,
+        15,
+        8
+      ],
+      "confidence": 0.3024757377698554,
+      "area": 120
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        283,
+        460,
+        15,
+        8
+      ],
+      "confidence": 0.3024757377698554,
+      "area": 120
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        315,
+        472,
+        15,
+        8
+      ],
+      "confidence": 0.3024757377698554,
+      "area": 120
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        315,
+        592,
+        15,
+        8
+      ],
+      "confidence": 0.3024757377698554,
+      "area": 120
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        438,
+        449,
+        15,
+        8
+      ],
+      "confidence": 0.3024757377698554,
+      "area": 120
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        465,
+        639,
+        15,
+        8
+      ],
+      "confidence": 0.3024757377698554,
+      "area": 120
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        519,
+        592,
+        15,
+        8
+      ],
+      "confidence": 0.3024757377698554,
+      "area": 120
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        375,
+        554,
+        15,
+        8
+      ],
+      "confidence": 0.3024757377698554,
+      "area": 120
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        315,
+        568,
+        15,
+        8
+      ],
+      "confidence": 0.3024757377698554,
+      "area": 120
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        282,
+        719,
+        15,
+        8
+      ],
+      "confidence": 0.3024757377698554,
+      "area": 120
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        243,
+        185,
+        17,
+        7
+      ],
+      "confidence": 0.3024551066217733,
+      "area": 119
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        224,
+        185,
+        17,
+        7
+      ],
+      "confidence": 0.3024551066217733,
+      "area": 119
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        243,
+        400,
+        17,
+        7
+      ],
+      "confidence": 0.3024551066217733,
+      "area": 119
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        188,
+        684,
+        17,
+        7
+      ],
+      "confidence": 0.3024551066217733,
+      "area": 119
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        88,
+        543,
+        17,
+        7
+      ],
+      "confidence": 0.3024551066217733,
+      "area": 119
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        82,
+        625,
+        17,
+        7
+      ],
+      "confidence": 0.3024551066217733,
+      "area": 119
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        254,
+        461,
+        17,
+        7
+      ],
+      "confidence": 0.3024551066217733,
+      "area": 119
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        213,
+        578,
+        17,
+        7
+      ],
+      "confidence": 0.3024551066217733,
+      "area": 119
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        383,
+        625,
+        17,
+        7
+      ],
+      "confidence": 0.3024551066217733,
+      "area": 119
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        365,
+        244,
+        17,
+        7
+      ],
+      "confidence": 0.3024551066217733,
+      "area": 119
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        212,
+        244,
+        17,
+        7
+      ],
+      "confidence": 0.3024551066217733,
+      "area": 119
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        224,
+        400,
+        17,
+        7
+      ],
+      "confidence": 0.3024551066217733,
+      "area": 119
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        525,
+        203,
+        23,
+        5
+      ],
+      "confidence": 0.3023725820294448,
+      "area": 115
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        399,
+        138,
+        19,
+        6
+      ],
+      "confidence": 0.30235195088136263,
+      "area": 114
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        204,
+        369,
+        16,
+        7
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        56,
+        578,
+        14,
+        8
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        97,
+        719,
+        14,
+        8
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        171,
+        684,
+        16,
+        7
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        142,
+        496,
+        14,
+        8
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        107,
+        601,
+        14,
+        8
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        231,
+        566,
+        16,
+        7
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        266,
+        590,
+        14,
+        8
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        283,
+        590,
+        14,
+        8
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        283,
+        660,
+        14,
+        8
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        411,
+        484,
+        14,
+        8
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        473,
+        474,
+        14,
+        8
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        364,
+        660,
+        16,
+        7
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        479,
+        707,
+        14,
+        8
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        540,
+        460,
+        16,
+        7
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        524,
+        543,
+        16,
+        7
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        523,
+        554,
+        16,
+        7
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        542,
+        543,
+        14,
+        8
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        509,
+        625,
+        14,
+        8
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        316,
+        543,
+        16,
+        7
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        442,
+        601,
+        14,
+        8
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        232,
+        613,
+        14,
+        8
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        226,
+        209,
+        18,
+        6
+      ],
+      "confidence": 0.3022281639928699,
+      "area": 108
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        143,
+        424,
+        18,
+        6
+      ],
+      "confidence": 0.3022281639928699,
+      "area": 108
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        482,
+        122,
+        15,
+        7
+      ],
+      "confidence": 0.3021662705486235,
+      "area": 105
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        482,
+        263,
+        15,
+        7
+      ],
+      "confidence": 0.3021662705486235,
+      "area": 105
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        57,
+        684,
+        15,
+        7
+      ],
+      "confidence": 0.3021662705486235,
+      "area": 105
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        100,
+        696,
+        15,
+        7
+      ],
+      "confidence": 0.3021662705486235,
+      "area": 105
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        73,
+        613,
+        15,
+        7
+      ],
+      "confidence": 0.3021662705486235,
+      "area": 105
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        429,
+        591,
+        15,
+        7
+      ],
+      "confidence": 0.3021662705486235,
+      "area": 105
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        121,
+        244,
+        15,
+        7
+      ],
+      "confidence": 0.3021662705486235,
+      "area": 105
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        263,
+        417,
+        15,
+        7
+      ],
+      "confidence": 0.3021662705486235,
+      "area": 105
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        95,
+        408,
+        15,
+        7
+      ],
+      "confidence": 0.3021662705486235,
+      "area": 105
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        95,
+        193,
+        15,
+        7
+      ],
+      "confidence": 0.3021662705486235,
+      "area": 105
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        208,
+        137,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        208,
+        153,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        522,
+        153,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        308,
+        290,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        226,
+        648,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        218,
+        460,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        67,
+        554,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        149,
+        519,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        241,
+        531,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        179,
+        601,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        212,
+        625,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        183,
+        660,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        328,
+        648,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        374,
+        674,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        442,
+        719,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        511,
+        531,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        315,
+        554,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        480,
+        566,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        446,
+        566,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        491,
+        449,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        411,
+        603,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        315,
+        460,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        227,
+        496,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        147,
+        543,
+        13,
+        8
+      ],
+      "confidence": 0.30214563940054134,
+      "area": 104
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        213,
+        696,
+        17,
+        6
+      ],
+      "confidence": 0.3021043771043771,
+      "area": 102
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        93,
+        418,
+        17,
+        6
+      ],
+      "confidence": 0.3021043771043771,
+      "area": 102
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        388,
+        674,
+        17,
+        6
+      ],
+      "confidence": 0.3021043771043771,
+      "area": 102
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        429,
+        639,
+        17,
+        6
+      ],
+      "confidence": 0.3021043771043771,
+      "area": 102
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        353,
+        474,
+        17,
+        6
+      ],
+      "confidence": 0.3021043771043771,
+      "area": 102
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        504,
+        590,
+        14,
+        7
+      ],
+      "confidence": 0.3020218525120486,
+      "area": 98
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        105,
+        244,
+        14,
+        7
+      ],
+      "confidence": 0.3020218525120486,
+      "area": 98
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        394,
+        416,
+        14,
+        7
+      ],
+      "confidence": 0.3020218525120486,
+      "area": 98
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        152,
+        104,
+        16,
+        6
+      ],
+      "confidence": 0.3019805902158843,
+      "area": 96
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        339,
+        244,
+        13,
+        7
+      ],
+      "confidence": 0.30187743447547366,
+      "area": 91
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        335,
+        103,
+        13,
+        7
+      ],
+      "confidence": 0.30187743447547366,
+      "area": 91
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        263,
+        103,
+        13,
+        7
+      ],
+      "confidence": 0.30187743447547366,
+      "area": 91
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        179,
+        418,
+        15,
+        6
+      ],
+      "confidence": 0.30185680332739157,
+      "area": 90
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        223,
+        533,
+        15,
+        6
+      ],
+      "confidence": 0.30185680332739157,
+      "area": 90
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        90,
+        103,
+        15,
+        6
+      ],
+      "confidence": 0.30185680332739157,
+      "area": 90
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        91,
+        521,
+        17,
+        5
+      ],
+      "confidence": 0.3017536475869809,
+      "area": 85
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        250,
+        410,
+        17,
+        5
+      ],
+      "confidence": 0.3017536475869809,
+      "area": 85
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        250,
+        195,
+        17,
+        5
+      ],
+      "confidence": 0.3017536475869809,
+      "area": 85
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        234,
+        193,
+        14,
+        6
+      ],
+      "confidence": 0.30173301643889877,
+      "area": 84
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        191,
+        291,
+        14,
+        6
+      ],
+      "confidence": 0.30173301643889877,
+      "area": 84
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        234,
+        408,
+        14,
+        6
+      ],
+      "confidence": 0.30173301643889877,
+      "area": 84
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        192,
+        639,
+        14,
+        6
+      ],
+      "confidence": 0.30173301643889877,
+      "area": 84
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        291,
+        307,
+        14,
+        6
+      ],
+      "confidence": 0.30173301643889877,
+      "area": 84
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        206,
+        566,
+        11,
+        7
+      ],
+      "confidence": 0.3015885984023239,
+      "area": 77
+    }
+  ],
+  "detection_count": 432,
+  "processing_time": 0.4320070743560791,
+  "engine": "classical_cv"
+}

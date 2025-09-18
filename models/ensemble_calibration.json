@@ -1,0 +1,11 @@
+{
+  "engines": {
+    "classical": 0.15,
+    "layoutlm": 0.45,
+    "qwen": 0.35,
+    "paddle": 0.05
+  },
+  "nms_threshold": 0.3,
+  "confidence_threshold": 0.5,
+  "max_detections": 50
+}

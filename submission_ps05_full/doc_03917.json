@@ -1,0 +1,135 @@
+{
+  "image": "doc_03917.png",
+  "detections": [
+    {
+      "bbox": [
+        0,
+        0,
+        792,
+        612
+      ],
+      "category_id": 4,
+      "confidence": 0.85
+    },
+    {
+      "bbox": [
+        169,
+        695,
+        7,
+        24
+      ],
+      "category_id": 1,
+      "confidence": 0.8
+    },
+    {
+      "bbox": [
+        52,
+        667,
+        66,
+        249
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        51,
+        556,
+        141,
+        509
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        312,
+        421,
+        133,
+        160
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        141,
+        419,
+        134,
+        162
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        141,
+        254,
+        148,
+        162
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        312,
+        253,
+        149,
+        160
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        312,
+        114,
+        136,
+        159
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        52,
+        79,
+        171,
+        507
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        10,
+        231,
+        49,
+        592
+      ],
+      "category_id": 3,
+      "confidence": 0.7
+    },
+    {
+      "bbox": [
+        10,
+        326,
+        107,
+        592
+      ],
+      "category_id": 3,
+      "confidence": 0.7
+    },
+    {
+      "bbox": [
+        10,
+        460,
+        34,
+        592
+      ],
+      "category_id": 3,
+      "confidence": 0.7
+    }
+  ]
+}

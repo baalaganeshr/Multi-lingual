@@ -1,0 +1,18 @@
+{
+  "competition": "PS-05 Document Layout Detection",
+  "stage": "Stage-1 Mock Dataset",
+  "total_images": 2000,
+  "successful_images": 2000,
+  "average_processing_time": 0.614605184674263,
+  "total_processing_time": 1229.210369348526,
+  "categories": {
+    "0": "Background",
+    "1": "Text",
+    "2": "Title",
+    "3": "List",
+    "4": "Table",
+    "5": "Figure"
+  },
+  "submission_format": "bbox [x,y,h,w] + category_id",
+  "timestamp": "2025-09-18 22:47:55"
+}

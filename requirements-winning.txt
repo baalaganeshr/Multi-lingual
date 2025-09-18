@@ -1,0 +1,14 @@
+# Minimal requirements for WINNING Docker container
+# Only the proven working dependencies
+
+# Core Python packages
+opencv-python==4.8.1.78
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# File I/O and utilities  
+pathlib2
+argparse
+
+# JSON processing
+json5

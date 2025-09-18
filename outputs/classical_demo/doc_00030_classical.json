@@ -1,0 +1,373 @@
+{
+  "image_path": "data\\mock\\MOCK_DATA\\documents\\doc_00030.png",
+  "image_shape": [
+    792,
+    612,
+    3
+  ],
+  "detections": [
+    {
+      "category_id": 4,
+      "category": "Table",
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "confidence": 0.85,
+      "area": 483301
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        72,
+        103,
+        47,
+        8
+      ],
+      "confidence": 0.3077573116788803,
+      "area": 376
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        94,
+        660,
+        45,
+        8
+      ],
+      "confidence": 0.30742721330956624,
+      "area": 360
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        90,
+        671,
+        36,
+        9
+      ],
+      "confidence": 0.30668449197860964,
+      "area": 324
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        100,
+        200,
+        39,
+        8
+      ],
+      "confidence": 0.30643691820162405,
+      "area": 312
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        112,
+        355,
+        27,
+        8
+      ],
+      "confidence": 0.30445632798573974,
+      "area": 216
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        315,
+        683,
+        27,
+        8
+      ],
+      "confidence": 0.30445632798573974,
+      "area": 216
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        142,
+        660,
+        27,
+        8
+      ],
+      "confidence": 0.30445632798573974,
+      "area": 216
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        74,
+        510,
+        26,
+        8
+      ],
+      "confidence": 0.3042912788010827,
+      "area": 208
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        68,
+        660,
+        24,
+        8
+      ],
+      "confidence": 0.3039611804317687,
+      "area": 192
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        190,
+        660,
+        21,
+        9
+      ],
+      "confidence": 0.3038992869875223,
+      "area": 189
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        225,
+        648,
+        25,
+        7
+      ],
+      "confidence": 0.3036104509143725,
+      "area": 175
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        385,
+        683,
+        24,
+        7
+      ],
+      "confidence": 0.30346603287779755,
+      "area": 168
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        57,
+        672,
+        25,
+        6
+      ],
+      "confidence": 0.3030946722123193,
+      "area": 150
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        57,
+        721,
+        25,
+        6
+      ],
+      "confidence": 0.3030946722123193,
+      "area": 150
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        57,
+        41,
+        24,
+        6
+      ],
+      "confidence": 0.3029708853238265,
+      "area": 144
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        278,
+        719,
+        19,
+        7
+      ],
+      "confidence": 0.30274394269492305,
+      "area": 133
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        213,
+        660,
+        19,
+        7
+      ],
+      "confidence": 0.30274394269492305,
+      "area": 133
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        127,
+        372,
+        22,
+        6
+      ],
+      "confidence": 0.30272331154684096,
+      "area": 132
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        72,
+        232,
+        18,
+        7
+      ],
+      "confidence": 0.30259952465834816,
+      "area": 126
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        437,
+        683,
+        16,
+        7
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        288,
+        104,
+        16,
+        7
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        463,
+        683,
+        16,
+        7
+      ],
+      "confidence": 0.3023106885851984,
+      "area": 112
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        229,
+        103,
+        18,
+        6
+      ],
+      "confidence": 0.3022281639928699,
+      "area": 108
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        305,
+        103,
+        18,
+        6
+      ],
+      "confidence": 0.3022281639928699,
+      "area": 108
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        249,
+        103,
+        17,
+        6
+      ],
+      "confidence": 0.3021043771043771,
+      "area": 102
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        325,
+        104,
+        17,
+        6
+      ],
+      "confidence": 0.3021043771043771,
+      "area": 102
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        62,
+        84,
+        16,
+        6
+      ],
+      "confidence": 0.3019805902158843,
+      "area": 96
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        316,
+        662,
+        19,
+        5
+      ],
+      "confidence": 0.3019599590678022,
+      "area": 95
+    },
+    {
+      "category_id": 1,
+      "category": "Text",
+      "bbox": [
+        69,
+        650,
+        18,
+        5
+      ],
+      "confidence": 0.30185680332739157,
+      "area": 90
+    }
+  ],
+  "detection_count": 30,
+  "processing_time": 0.049039602279663086,
+  "engine": "classical_cv"
+}

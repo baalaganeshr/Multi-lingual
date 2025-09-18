@@ -1,0 +1,55 @@
+{
+  "image": "doc_03623.png",
+  "detections": [
+    {
+      "bbox": [
+        0,
+        0,
+        783,
+        594
+      ],
+      "category_id": 4,
+      "confidence": 0.85
+    },
+    {
+      "bbox": [
+        41,
+        579,
+        153,
+        252
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        301,
+        272,
+        458,
+        253
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        40,
+        272,
+        305,
+        253
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    },
+    {
+      "bbox": [
+        40,
+        145,
+        115,
+        472
+      ],
+      "category_id": 5,
+      "confidence": 0.75
+    }
+  ]
+}

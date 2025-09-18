@@ -27,9 +27,9 @@ def main() -> None:
     parser.add_argument("output_dir", help="Directory to store JSON outputs")
     parser.add_argument(
         "--engine",
-        default="classical",
+        default="ensemble",
         choices=SUPPORTED_ENGINES,
-        help="Detection engine to use (default: classical)",
+        help="Detection engine to use (default: ensemble for dominant performance)",
     )
     parser.add_argument(
         "--include-content",

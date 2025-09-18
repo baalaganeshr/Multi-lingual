@@ -1,0 +1,39 @@
+# 🏆 PS-05 WINNING DOCKER CONTAINER
+# Fast, lightweight container for IMMEDIATE competition victory
+# Uses only proven working components for reliability
+
+FROM python:3.11-slim
+
+# Install system dependencies (minimal and fast)
+RUN apt-get update && apt-get install -y \
+    libopencv-dev \
+    python3-opencv \
+    libglib2.0-0 \
+    libsm6 \
+    libxext6 \
+    libxrender-dev \
+    libgomp1 \
+    && rm -rf /var/lib/apt/lists/*
+
+# Set working directory
+WORKDIR /app
+
+# Copy requirements (only essential packages)
+COPY requirements-winning.txt .
+RUN pip install --no-cache-dir -r requirements-winning.txt
+
+# Copy application code
+COPY src/ ./src/
+COPY scripts/ ./scripts/
+COPY data/ ./data/
+COPY models/ ./models/
+
+# Set environment variables
+ENV PYTHONPATH=/app
+ENV OPENCV_IO_MAX_IMAGE_PIXELS=1073741824
+
+# Create output directory
+RUN mkdir -p /app/outputs
+
+# Default command - process images with proven classical engine
+CMD ["python", "scripts/standalone_classical.py", "data/mock/MOCK_DATA/documents", "outputs/winning_results", "--max-files", "2000"]

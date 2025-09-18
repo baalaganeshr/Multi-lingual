@@ -1,0 +1,6 @@
+# Optional dependencies for LayoutLMv3-based engine
+torch>=2.2.0
+transformers>=4.41.0
+sentencepiece>=0.1.99
+huggingface-hub>=0.23.0
+datasets>=2.20.0
